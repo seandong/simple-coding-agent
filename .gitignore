@@ -1,0 +1,22 @@
+# Binaries
+agent
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.out
+
+# Go workspace/cache
+.gocache/
+.gomodcache/
+
+# IDE/editor
+.DS_Store
+.idea/
+.vscode/
+
